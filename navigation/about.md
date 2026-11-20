@@ -20,7 +20,7 @@ gallery_images:
 
 <!-- markdownlint-disable MD033 -->
 
-## As a conversation Starter yyyyy
+## As a conversation Starter yyyyyy
 
 Here are some places I have lived.
 
