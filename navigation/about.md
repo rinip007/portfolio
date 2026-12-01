@@ -82,16 +82,19 @@ Here are the school's I have been too:
 - 🏫 I went to Stone Ranch for Preschool
 - 🏫 I went to Monterey Ridge for Elementary School
 - 🏫 I went to Oak Valley for Middle School
-- 🏫 I've lived in San Diego all my life
+- 🏫 I've lived in San Diego all my life and love the weather here!!!
+- 🏖️ Going to the beach and hiking on the beautiful trails here is something I love doing
 
 ### About mui Family
 
-Everything for me, as for many others, revolves around family and faith.
-
-- Both my parents and immigrants from India
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
-- The gallery of pics has some of my family, fun, culture and faith memories.
-
+- Both my parents and immigrants from India and moved to San Diego in 2006
+- A lot of my family is spread around in India, Australia, Florida, and New Jersey
+- I have a pretty huge family and there are many people from around my grandparent's villages who have the same last name as me but aren't related
+- My grandparents have lived with me for all my life and have had a big part of my childhood
+- I don't have any siblings but I have 2 cousins who life in Del Sur
+- Me and my family love to travel around and have been to Australia, Italy, India, Costa Rica, and Swizerland
+- In the United States, me and my family have been to 19 national parks and love exploring in nature
+- The gallery of pics has some of my family, culture, and memories
 <comment>
 Gallery of Pics
 </comment>
