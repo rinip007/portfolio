@@ -14,6 +14,8 @@ gallery_images:
   - parasailing.JPG
   - taj_mahal.jpeg
   - diwali2026.jpeg
+  - rocky_mountain.jpeg
+  - sydney.jpeg
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -79,7 +81,7 @@ Here are the school's I have been too:
 - 🏫 I went to Stone Ranch for Preschool
 - 🏫 I went to Monterey Ridge for Elementary School
 - 🏫 I went to Oak Valley for Middle School
-- 🏫 I've lived in San Diego all my life and love the weather here!!!
+- ☀️ I've lived in San Diego all my life and love the weather here!!!
 - 🏖️ Going to the beach and hiking on the beautiful trails here is something I love doing
 - 🎾 I also play tennis and am on the Del Norte Girl's Varsity
 
