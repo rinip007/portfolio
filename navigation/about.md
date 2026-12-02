@@ -4,18 +4,16 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - birthday.JPG
+  - diwali.JPEG
+  - mammoth.JPG
+  - tennis.jpeg
+  - colorado.jpg
+  - grand_canyon.jpeg
+  - yosemite.jpeg
+  - parasailing.JPG
+  - taj_mahal.jpeg
+  - diwali2026.jpeg
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -41,7 +39,6 @@ Flags are made using Wikipedia images
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "WASSUP", "description": "California - forever"},
-        {"flag": "e/ef/Flag_of_Hawaii.svg", "greeting": "Aloha", "description": "Hawaii - 2 years"},
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -84,6 +81,7 @@ Here are the school's I have been too:
 - 🏫 I went to Oak Valley for Middle School
 - 🏫 I've lived in San Diego all my life and love the weather here!!!
 - 🏖️ Going to the beach and hiking on the beautiful trails here is something I love doing
+- 🎾 I also play tennis and am on the Del Norte Girl's Varsity
 
 ### About mui Family
 
@@ -91,6 +89,7 @@ Here are the school's I have been too:
 - A lot of my family is spread around in India, Australia, Florida, and New Jersey
 - I have a pretty huge family and there are many people from around my grandparent's villages who have the same last name as me but aren't related
 - My grandparents have lived with me for all my life and have had a big part of my childhood
+- My grandma taught me her native language of Gujrati which I can 
 - I don't have any siblings but I have 2 cousins who life in Del Sur
 - Me and my family love to travel around and have been to Australia, Italy, India, Costa Rica, and Swizerland
 - In the United States, me and my family have been to 19 national parks and love exploring in nature
