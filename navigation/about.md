@@ -40,7 +40,9 @@ Flags are made using Wikipedia images
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "WASSUP", "description": "California - forever"},
+        {"flag": "0/01/Flag_of_California.svg", "greeting": "WASSUP", "description": "California - forever"}
+        {"flag"; "/0/03/Flag_of_Italy.svg", "greeting": "Pura Vida", "description": "Costa Rica"},
+    
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -91,7 +93,7 @@ Here are the school's I have been too:
 - A lot of my family is spread around in India, Australia, Florida, and New Jersey
 - I have a pretty huge family and there are many people from around my grandparent's villages who have the same last name as me but aren't related
 - My grandparents have lived with me for all my life and have had a big part of my childhood
-- My grandma taught me her native language of Gujrati which I can 
+- My grandma taught me her native language of Gujrati
 - I don't have any siblings but I have 2 cousins who life in Del Sur
 - Me and my family love to travel around and have been to Australia, Italy, India, Costa Rica, and Swizerland
 - In the United States, me and my family have been to 19 national parks and love exploring in nature
