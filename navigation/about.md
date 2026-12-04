@@ -41,7 +41,7 @@ Flags are made using Wikipedia images
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "WASSUP", "description": "California - forever"},
-        {"flag"; "/0/03/Flag_of_Italy.svg", "greeting": "Pura Vida", "description": "Costa Rica"}
+        {"flag": "/0/03/Flag_of_Italy.svg", "greeting": "Pura Vida", "description": "Costa Rica"}
     
     ];
 
