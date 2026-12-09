@@ -1,10 +1,12 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import Barrier from '/assets/js/GameEnginev1.1/essentials/Barrier.js';
-import PlayerPlatformer from '/assets/js/GameEnginev1.1/essentials/PlayerPlatformer.js';
-import PlatformChallenge from '/assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
+import GameEnvBackground from '../../../GameEnginev1.1/essentials/GameEnvBackground.js';
+import Barrier from '../../../GameEnginev1.1/essentials/Barrier.js';
+import PlayerPlatformer from '../../../GameEnginev1.1/essentials/PlayerPlatformer.js';
+import PlatformChallenge from '../../../GameEnginev1.1/essentials/PlatformChallenge.js';
 
-class GameLevelPlatform {
+
+
+
+class GameLevel1 {
   static displayName = "Winter Wonderland";
 
   constructor(gameEnv) {
@@ -12,7 +14,7 @@ class GameLevelPlatform {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Winter", src: path + "/images/platformer/backgrounds/winter.png" }
+        data: { name: "Winter", src: path + "/images/projects/gamify/platformer/background/winter.png" }
       },
       {
         class: Barrier,
@@ -35,7 +37,7 @@ class GameLevelPlatform {
         data: {
           id: "player",
           name: "Buddy",
-          src: path + "/images/platformer/sprites/elf_sprite.png",
+          src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
           SCALE_FACTOR: 8,
           STEP_FACTOR: 1200,
           ANIMATION_RATE: 20,
@@ -56,7 +58,7 @@ class GameLevelPlatform {
         data: {
           coins: [
             {
-              src: path + "/images/platformer/obstacles/dimonds.png",
+              src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
               x: 0.11,
               y: 0.2,
               pixels: { width: 225, height: 225 },
@@ -65,7 +67,7 @@ class GameLevelPlatform {
           ],
           enemies: [
             {
-              src: path + "/images/platformer/sprites/snowman.png",
+              src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
               x: 0.6,
               y: 0.8,
               pixels: { width: 308, height: 327 },
@@ -80,5 +82,6 @@ class GameLevelPlatform {
   }
 }
 
-export const gameLevelClasses = [GameLevelPlatform];
-export { GameControl };
+// export const gameLevelClasses = [GameLevelPlatform];
+// export { GameControl };
+export default GameLevel1;
