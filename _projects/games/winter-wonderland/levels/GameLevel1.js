@@ -58,7 +58,7 @@ class GameLevel1 {
         data: {
           coins: [
             {
-              src: path + "/images/projects/winter-wonderland/platformer/sprites/candy_cane.png",
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/present.png",
               x: 0.11,
               y: 0.2,
               pixels: { width: 225, height: 225 },
@@ -67,7 +67,7 @@ class GameLevel1 {
           ],
           enemies: [
             {
-              src: path + "/images/projects/winter-wonderland/platformer/sprites/elf_sprite.png",
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/newsanta-evil.png",
               x: 0.6,
               y: 0.8,
               pixels: { width: 308, height: 327 },
