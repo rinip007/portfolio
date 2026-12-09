@@ -58,7 +58,7 @@ class GameLevel1 {
         data: {
           coins: [
             {
-              src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
+              src: path + "/images/projects/gamify/platformer/sprites/candy_cane.png",
               x: 0.11,
               y: 0.2,
               pixels: { width: 225, height: 225 },
