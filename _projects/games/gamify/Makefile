@@ -71,7 +71,7 @@ assets:
 		done; \
 	fi
 	@if [ -d "levels" ]; then mkdir -p $(JS_DEST)/levels; cp levels/*.js $(JS_DEST)/levels/ 2>/dev/null || true; fi
-	@if [ -d "levels" ]; then mkdir -p $(JS_DEST)/winter-wonderland; cp winter-wonderland/levels/*.js $(JS_DEST)/levels/ 2>/dev/null || true; fi
+	@if [ -d "winter-wonderland/levels" ]; then mkdir -p $(JS_DEST)/levels; cp winter-wonderland/levels/*.js $(JS_DEST)/levels/ 2>/dev/null || true; fi
 	@if [ -d "model" ]; then mkdir -p $(JS_DEST)/model; cp model/*.js $(JS_DEST)/model/ 2>/dev/null || true; fi
 	@if [ -d "services" ]; then mkdir -p $(JS_DEST)/services; cp services/*.js $(JS_DEST)/services/ 2>/dev/null || true; fi
 	@if [ -d "data" ]; then mkdir -p $(JS_DEST)/data; cp data/*.js $(JS_DEST)/data/ 2>/dev/null || true; fi
@@ -81,7 +81,7 @@ assets:
 	@
 	@# Images
 	@if [ -d "images" ]; then mkdir -p $(IMAGES_DEST); cp -r images/* $(IMAGES_DEST)/ 2>/dev/null || true; fi
-	@if [ -d "winter-wonderland" ]; then mkdir -p $(IMAGES_DEST); cp -r winter-wonderland/images/* $(IMAGES_DEST)/ 2>/dev/null || true; fi
+	@if [ -d "winter-wonderland/images" ]; then mkdir -p $(IMAGES_DEST); cp -r winter-wonderland/images/* $(IMAGES_DEST)/ 2>/dev/null || true; fi
 	@if [ -f "favicon.png" ]; then mkdir -p $(IMAGES_DEST); cp favicon.png $(IMAGES_DEST)/favicon.png; fi
 	@
 	@# Native Jekyll SASS processing
