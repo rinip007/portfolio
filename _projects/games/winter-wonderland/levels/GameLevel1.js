@@ -14,7 +14,7 @@ class GameLevel1 {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Winter", src: path + "/images/projects/gamify/platformer/background/winter.png" }
+        data: { name: "Winter", src: path + "/images/projects/winter-wonderland/platformer/background/winter.png" }
       },
       {
         class: Barrier,
@@ -37,7 +37,7 @@ class GameLevel1 {
         data: {
           id: "player",
           name: "Buddy",
-          src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
+          src: path + "/images/projects/winter-wonderland/platformer/sprites/elf_sprite.png",
           SCALE_FACTOR: 8,
           STEP_FACTOR: 1200,
           ANIMATION_RATE: 20,
@@ -58,7 +58,7 @@ class GameLevel1 {
         data: {
           coins: [
             {
-              src: path + "/images/projects/gamify/platformer/sprites/candy_cane.png",
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/candy_cane.png",
               x: 0.11,
               y: 0.2,
               pixels: { width: 225, height: 225 },
@@ -67,7 +67,7 @@ class GameLevel1 {
           ],
           enemies: [
             {
-              src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/elf_sprite.png",
               x: 0.6,
               y: 0.8,
               pixels: { width: 308, height: 327 },
