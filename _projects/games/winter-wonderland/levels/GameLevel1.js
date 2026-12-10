@@ -28,7 +28,7 @@ class GameLevel1 {
           y: 0.4,
           width: 0.2,
           height: 0.05,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(120, 32, 32, 0.9)",
           visible: true
         }
       },
@@ -60,10 +60,24 @@ class GameLevel1 {
           coins: [
             {
               src: path + "/images/projects/winter-wonderland/platformer/sprites/present.png",
-              x: 0.11,
+              x: 0.60,
               y: 0.2,
               pixels: { width: 225, height: 225 },
-              size: 0.06
+              size: 0.1
+            },
+            {
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/present.png",
+              x: 0.11,
+              y: 0.1,
+              pixels: { width: 225, height: 225 },
+              size: 0.1
+            },
+            {
+              src: path + "/images/projects/winter-wonderland/platformer/sprites/present.png",
+              x: 0.80,
+              y: 0.6,
+              pixels: { width: 225, height: 225 },
+              size: 0.1
             }
           ],
           enemies: [
