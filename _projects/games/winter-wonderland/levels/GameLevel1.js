@@ -7,7 +7,7 @@ import PlatformChallenge from '../../../GameEnginev1.1/essentials/PlatformChalle
 
 
 class GameLevel1 {
-  static displayName = "Winter Wonderland";
+  static displayName = "Saving Santa";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
