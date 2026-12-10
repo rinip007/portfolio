@@ -149,7 +149,7 @@ export default class PlayerPlatformer extends Player {
   }
 }
 
-  update() {
+    update() {
     if (this.gameEnv?.gameControl?.isPaused) {
       this.draw();
       return;
@@ -167,8 +167,34 @@ export default class PlayerPlatformer extends Player {
 
     // Positive verticalVelocity is upward; canvas Y increases downward.
     this.velocity.y = -this.verticalVelocity;
-    // Resolve platform contacts after movement, without Player's second gravity pass.
     this.move();
+
+    // Land on top of any Barrier when falling or resting
+    if (this.verticalVelocity <= 0 && this.gameEnv?.gameObjects) {
+      for (const obj of this.gameEnv.gameObjects) {
+        if (obj instanceof Barrier) {
+          const bx = obj.position?.x ?? obj.x;
+          const by = obj.position?.y ?? obj.y;
+          const bw = obj.width;
+          if (bx !== undefined && by !== undefined && bw !== undefined) {
+            const withinX = this.position.x + this.width > bx && this.position.x < bx + bw;
+            const feetY = this.position.y + this.height;
+            if (withinX && feetY >= by && feetY <= by + Math.max(35, Math.abs(this.verticalVelocity) + 20)) {
+              this.position.y = by - this.height;
+              this.land();
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    // Fallback: if Buddy hits the bottom of the screen, still allow jumping
+    if (this.gameEnv && this.position.y + this.height >= this.gameEnv.innerHeight - 2) {
+      this.position.y = this.gameEnv.innerHeight - this.height;
+      this.land();
+    }
+
     this.draw();
     this.collisionChecks();
     this.setupCanvas();
@@ -176,4 +202,6 @@ export default class PlayerPlatformer extends Player {
     this.isGrounded = this._groundedThisFrame;
     this.velocity.y = -this.verticalVelocity;
   }
+
+  
 }

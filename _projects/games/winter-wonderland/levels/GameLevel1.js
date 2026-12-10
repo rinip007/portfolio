@@ -18,7 +18,7 @@ class GameLevel1 {
       },
       {
         class: Barrier,
-        data: { id: "floor", x: 0, y: 0.92, width: 1, height: 0.08, visible: false }
+        data: { id: "floor", x: 0, y: 0.85, width: 1, height: 0.15, visible: false }
       },
       {
         class: Barrier,
@@ -37,18 +37,18 @@ class GameLevel1 {
         data: {
           id: "player",
           name: "Buddy",
-          src: path + "/images/projects/gamify/platformer/sprites/elf_sprite.png",
-          SCALE_FACTOR: 5,
+          src: path + "/images/projects/winter-wonderland/platformer/sprites/elf_sprite.png",
+          SCALE_FACTOR: 7,
           STEP_FACTOR: 1200,
           ANIMATION_RATE: 12,
           INIT_POSITION: { x: 0.1, y: 0.5 },
-          pixels: { width: 768, height: 1024 },
+          pixels: { width: 864, height: 1152 },
           orientation: { rows: 4, columns: 3 },
           down: { row: 0, start: 0, columns: 3 },
           right: { row: 1, start: 0, columns: 3 },
           left: { row: 2, start: 0, columns: 3 },
           up: { row: 3, start: 0, columns: 3 },
-          hitbox: { widthPercentage: 0.3, heightPercentage: 0.2 },
+          hitbox: { widthPercentage: 0.2, heightPercentage: 0, radiusPercentage: 1.2 },
           keypress: { up: 87, left: 65, down: 83, right: 68 },
           gravityAcceleration: 0.1,
           jumpVelocity: 7
@@ -70,11 +70,11 @@ class GameLevel1 {
             {
               src: path + "/images/projects/winter-wonderland/platformer/sprites/newsanta-evil.png",
               x: 0.6,
-              y: 0.8,
+              y: 0.80,
               pixels: { width: 308, height: 327 },
-              name: "Olaf",
+              name: "Santa",
               size: 0.12,
-              patrol: 0.08
+              patrol: 0.3
             }
           ]
         }
