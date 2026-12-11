@@ -1,9 +1,9 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import ClickerGame from '/assets/js/GameEnginev1.1/essentials/ClickerGame.js';
+import GameControl from '../../../GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '../../../GameEnginev1.1/essentials/GameEnvBackground.js';
+import ClickerGame from '../../../GameEnginev1.1/essentials/ClickerGame.js';
 
-class GameLevelClicker {
-  static displayName = "Cool Cookie";
+class GameLevel2 {
+  static displayName = "Shock the Snow";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
@@ -35,5 +35,6 @@ class GameLevelClicker {
   }
 }
 
-export const gameLevelClasses = [GameLevelClicker];
-export { GameControl };
+// export const gameLevelClasses = [GameLevelClicker];
+// export { GameControl };
+export default GameLevel2;
